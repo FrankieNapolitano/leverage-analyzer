@@ -2,18 +2,18 @@
  "asof": "2026-11-30",
  "clusters": {
   "k": 4,
-  "silhouette": 0.166600926222435,
+  "silhouette": 0.1665982087083944,
   "today": {
    "nearest_type": "Expensive market meets a shock",
    "distances": {
     "Credit stress in a slowing economy": 1.204,
-    "Expensive market meets a shock": 0.665,
-    "Aftershock in a young recovery": 1.219,
-    "Fed-tightening / inflation squeeze": 1.001
+    "Expensive market meets a shock": 0.658,
+    "Aftershock in a young recovery": 1.213,
+    "Fed-tightening / inflation squeeze": 0.997
    },
    "today_percentiles": {
     "cape_vs_20y": 0.78,
-    "sp500_ret_12m": 0.43,
+    "sp500_ret_12m": 0.44,
     "short_rate_chg_12m": 0.46,
     "t10y_chg_12m": 0.88,
     "real_short_rate": 0.43,
@@ -187,7 +187,7 @@
    "peak_date": "2000-03-24",
    "depth_pct": -49.1,
    "crash_type": "Expensive market meets a shock",
-   "similarity": 47.0,
+   "similarity": 48.0,
    "most_similar_on": "Inflation, Volatility, Real short rate",
    "most_different_on": "Oil price change, 10-yr change (12m), 10-yr yield"
   }
@@ -200,14 +200,14 @@
    "next_12m_max_drawdown": -27.45
   },
   {
-   "month": "1999-07",
+   "month": "1999-09",
    "distance": 0.36,
-   "next_12m_return": 7.68,
+   "next_12m_return": 11.99,
    "next_12m_max_drawdown": -11.19
   },
   {
    "month": "2018-05",
-   "distance": 0.44,
+   "distance": 0.43,
    "next_12m_return": 1.73,
    "next_12m_max_drawdown": -19.78
   },
@@ -272,22 +272,22 @@
    "next_12m_max_drawdown": -5.48
   },
   {
+   "month": "1999-03",
+   "distance": 0.63,
+   "next_12m_return": 16.5,
+   "next_12m_max_drawdown": -12.08
+  },
+  {
    "month": "2017-09",
    "distance": 0.66,
    "next_12m_return": 15.66,
    "next_12m_max_drawdown": -10.16
-  },
-  {
-   "month": "1996-07",
-   "distance": 0.66,
-   "next_12m_return": 49.12,
-   "next_12m_max_drawdown": -9.63
   }
  ],
  "analog_months_stats": {
   "n": 15,
-  "median_next_12m_return": 10.591799943836877,
-  "share_with_10pct_drawdown": 0.7333333333333333,
+  "median_next_12m_return": 11.99023941498858,
+  "share_with_10pct_drawdown": 0.8,
   "share_with_20pct_drawdown": 0.26666666666666666
  },
  "sector_gap_by_credit": [
