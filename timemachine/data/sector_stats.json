@@ -7,8 +7,8 @@
   "gap_when_not": -0.17400000000000004,
   "difference": -3.6835,
   "perm_p_value": 0.19315,
-  "corr_gap_vs_spread_change": -0.4742808833277394,
-  "corr_p_value": 0.05605,
+  "corr_gap_vs_spread_change": -0.4744336449278382,
+  "corr_p_value": 0.056,
   "share_heavy_worse": 0.6153846153846154
  },
  "french_1928_plus": {
@@ -49,8 +49,8 @@
   "gap_when_not": -2.553333333333333,
   "difference": -6.674523809523809,
   "perm_p_value": 0.087,
-  "corr_gap_vs_spread_change": -0.1350612635899208,
-  "corr_p_value": 0.1952,
+  "corr_gap_vs_spread_change": -0.1359719237450592,
+  "corr_p_value": 0.1942,
   "share_heavy_worse": 0.6896551724137931,
   "median_when_tightened": -4.45,
   "median_when_not": -0.59,
