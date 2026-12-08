@@ -7,13 +7,13 @@
    "nearest_type": "Expensive market meets a shock",
    "distances": {
     "Credit stress in a slowing economy": 1.226,
-    "Expensive market meets a shock": 0.686,
-    "Aftershock in a young recovery": 1.245,
-    "Fed-tightening / inflation squeeze": 0.961
+    "Expensive market meets a shock": 0.681,
+    "Aftershock in a young recovery": 1.241,
+    "Fed-tightening / inflation squeeze": 0.958
    },
    "today_percentiles": {
     "cape_vs_20y": 0.78,
-    "sp500_ret_12m": 0.4,
+    "sp500_ret_12m": 0.41,
     "short_rate_chg_12m": 0.59,
     "t10y_chg_12m": 0.87,
     "real_short_rate": 0.43,
@@ -219,7 +219,7 @@
   },
   {
    "month": "2007-10",
-   "distance": 0.54,
+   "distance": 0.53,
    "next_12m_return": -37.47,
    "next_12m_max_drawdown": -45.21
   },
@@ -249,7 +249,7 @@
   },
   {
    "month": "2024-04",
-   "distance": 0.62,
+   "distance": 0.61,
    "next_12m_return": 10.59,
    "next_12m_max_drawdown": -18.9
   },

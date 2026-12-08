@@ -13,47 +13,47 @@
  },
  "french_1928_plus": {
   "label": "Ken French 49 industries, 1928+",
-  "n": 41,
+  "n": 42,
   "n_tightened": 21,
-  "gap_when_tightened": -6.25,
-  "gap_when_not": -2.2800000000000002,
-  "difference": -3.9699999999999998,
-  "perm_p_value": 0.106,
-  "corr_gap_vs_spread_change": -0.3172634457478117,
-  "corr_p_value": 0.03015,
-  "share_heavy_worse": 0.7073170731707317
+  "gap_when_tightened": -6.2909523809523815,
+  "gap_when_not": -2.374761904761905,
+  "difference": -3.9161904761904767,
+  "perm_p_value": 0.105,
+  "corr_gap_vs_spread_change": -0.3158571162945012,
+  "corr_p_value": 0.0298,
+  "share_heavy_worse": 0.7142857142857143
  },
  "french_1950_plus": {
   "label": "Ken French 49 industries, 1950+",
-  "n": 34,
+  "n": 35,
   "n_tightened": 16,
-  "gap_when_tightened": -6.2375,
-  "gap_when_not": -1.4849999999999999,
-  "difference": -4.7524999999999995,
-  "perm_p_value": 0.0991,
-  "corr_gap_vs_spread_change": -0.2726475529276966,
-  "corr_p_value": 0.0609,
-  "share_heavy_worse": 0.6764705882352942
+  "gap_when_tightened": -6.29125,
+  "gap_when_not": -1.631578947368421,
+  "difference": -4.6596710526315785,
+  "perm_p_value": 0.09175,
+  "corr_gap_vs_spread_change": -0.2687240913489155,
+  "corr_p_value": 0.0616,
+  "share_heavy_worse": 0.6857142857142857
  },
  "rate_shock_only": {
   "n_rate_shock": 14,
-  "gap_after_rate_rise": -3.3349999999999995,
-  "gap_otherwise": -4.8207407407407405,
-  "perm_p_value": 0.6662
+  "gap_after_rate_rise": -3.37,
+  "gap_otherwise": -4.814285714285715,
+  "perm_p_value": 0.6723
  },
  "investment_1963_plus": {
   "label": "Aggressive vs conservative investors (top vs bottom 20% asset growth), 1963+",
   "n": 29,
   "n_tightened": 14,
-  "gap_when_tightened": -9.227857142857141,
-  "gap_when_not": -2.553333333333333,
-  "difference": -6.674523809523809,
-  "perm_p_value": 0.087,
-  "corr_gap_vs_spread_change": -0.1359719237450592,
-  "corr_p_value": 0.1942,
-  "share_heavy_worse": 0.6896551724137931,
+  "gap_when_tightened": -9.236428571428572,
+  "gap_when_not": -2.9053333333333327,
+  "difference": -6.331095238095239,
+  "perm_p_value": 0.0997,
+  "corr_gap_vs_spread_change": -0.12835285160976243,
+  "corr_p_value": 0.20225,
+  "share_heavy_worse": 0.7241379310344828,
   "median_when_tightened": -4.45,
-  "median_when_not": -0.59,
-  "gap_when_tightened_ex2000": -5.946153846153847
+  "median_when_not": -1.93,
+  "gap_when_tightened_ex2000": -5.955384615384615
  }
 }
