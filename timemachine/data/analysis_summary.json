@@ -6,14 +6,14 @@
   "today": {
    "nearest_type": "Expensive market meets a shock",
    "distances": {
-    "Credit stress in a slowing economy": 1.231,
-    "Expensive market meets a shock": 0.718,
-    "Aftershock in a young recovery": 1.265,
-    "Fed-tightening / inflation squeeze": 0.98
+    "Credit stress in a slowing economy": 1.233,
+    "Expensive market meets a shock": 0.732,
+    "Aftershock in a young recovery": 1.275,
+    "Fed-tightening / inflation squeeze": 0.988
    },
    "today_percentiles": {
     "cape_vs_20y": 0.78,
-    "sp500_ret_12m": 0.36,
+    "sp500_ret_12m": 0.33,
     "short_rate_chg_12m": 0.59,
     "t10y_chg_12m": 0.87,
     "real_short_rate": 0.43,
@@ -124,7 +124,7 @@
    "peak_date": "2026-10-06",
    "depth_pct": -11.6,
    "crash_type": "Expensive market meets a shock",
-   "similarity": 72.0,
+   "similarity": 71.0,
    "most_similar_on": "Unemployment change, Oil price change, Real short rate",
    "most_different_on": "Volatility, Prior 12m return, Fed tightening (12m)"
   },
@@ -133,7 +133,7 @@
    "peak_date": "1999-07-16",
    "depth_pct": -12.1,
    "crash_type": "Expensive market meets a shock",
-   "similarity": 65.0,
+   "similarity": 64.0,
    "most_similar_on": "Unemployment, Inflation, Industrial production",
    "most_different_on": "Prior 12m return, Oil price change, Credit spread change"
   },
@@ -142,7 +142,7 @@
    "peak_date": "2025-02-19",
    "depth_pct": -18.9,
    "crash_type": "Expensive market meets a shock",
-   "similarity": 57.0,
+   "similarity": 56.0,
    "most_similar_on": "Inflation, Real short rate, Industrial production",
    "most_different_on": "Oil price change, Prior 12m return, Volatility"
   },
@@ -153,14 +153,14 @@
    "crash_type": "Fed-tightening / inflation squeeze",
    "similarity": 56.0,
    "most_similar_on": "Industrial production, Inflation, Real short rate",
-   "most_different_on": "Volatility, CAPE valuation, 10-yr yield"
+   "most_different_on": "Volatility, CAPE valuation, Prior 12m return"
   },
   {
    "id": 32,
    "peak_date": "2007-10-09",
    "depth_pct": -56.8,
    "crash_type": "Expensive market meets a shock",
-   "similarity": 56.0,
+   "similarity": 55.0,
    "most_similar_on": "Inflation, Industrial production, Real short rate",
    "most_different_on": "CAPE valuation, 10-yr change (12m), Oil price change"
   },
@@ -169,7 +169,7 @@
    "peak_date": "2022-01-03",
    "depth_pct": -25.4,
    "crash_type": "Expensive market meets a shock",
-   "similarity": 51.0,
+   "similarity": 50.0,
    "most_similar_on": "Unemployment, Oil price change, Inflation",
    "most_different_on": "Unemployment change, 10-yr yield, Prior 12m return"
   },
@@ -201,13 +201,13 @@
   },
   {
    "month": "1999-07",
-   "distance": 0.39,
+   "distance": 0.4,
    "next_12m_return": 7.68,
    "next_12m_max_drawdown": -11.19
   },
   {
    "month": "2018-05",
-   "distance": 0.44,
+   "distance": 0.45,
    "next_12m_return": 1.73,
    "next_12m_max_drawdown": -19.78
   },
@@ -219,13 +219,13 @@
   },
   {
    "month": "2007-10",
-   "distance": 0.54,
+   "distance": 0.55,
    "next_12m_return": -37.47,
    "next_12m_max_drawdown": -45.21
   },
   {
    "month": "2025-01",
-   "distance": 0.56,
+   "distance": 0.57,
    "next_12m_return": 14.87,
    "next_12m_max_drawdown": -18.9
   },
@@ -236,16 +236,16 @@
    "next_12m_max_drawdown": -22.77
   },
   {
-   "month": "1997-01",
-   "distance": 0.61,
-   "next_12m_return": 24.69,
-   "next_12m_max_drawdown": -10.8
-  },
-  {
    "month": "2018-11",
    "distance": 0.62,
    "next_12m_return": 13.8,
    "next_12m_max_drawdown": -15.74
+  },
+  {
+   "month": "1997-01",
+   "distance": 0.62,
+   "next_12m_return": 24.69,
+   "next_12m_max_drawdown": -10.8
   },
   {
    "month": "2006-05",
@@ -261,13 +261,13 @@
   },
   {
    "month": "2024-04",
-   "distance": 0.63,
+   "distance": 0.64,
    "next_12m_return": 10.59,
    "next_12m_max_drawdown": -18.9
   },
   {
    "month": "2025-09",
-   "distance": 0.64,
+   "distance": 0.65,
    "next_12m_return": 14.4,
    "next_12m_max_drawdown": -9.1
   },
@@ -278,9 +278,9 @@
    "next_12m_max_drawdown": -9.63
   },
   {
-   "month": "2017-09",
-   "distance": 0.68,
-   "next_12m_return": 15.66,
+   "month": "2017-08",
+   "distance": 0.69,
+   "next_12m_return": 17.39,
    "next_12m_max_drawdown": -10.16
   }
  ],
