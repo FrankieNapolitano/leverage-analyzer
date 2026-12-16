@@ -4,12 +4,12 @@
   "n": 13,
   "n_tightened": 8,
   "gap_when_tightened": -3.8575,
-  "gap_when_not": -0.17400000000000004,
-  "difference": -3.6835,
-  "perm_p_value": 0.19315,
-  "corr_gap_vs_spread_change": -0.4744336449278382,
-  "corr_p_value": 0.056,
-  "share_heavy_worse": 0.6153846153846154
+  "gap_when_not": -0.484,
+  "difference": -3.3735,
+  "perm_p_value": 0.21235,
+  "corr_gap_vs_spread_change": -0.46426382124657595,
+  "corr_p_value": 0.06,
+  "share_heavy_worse": 0.6923076923076923
  },
  "french_1928_plus": {
   "label": "Ken French 49 industries, 1928+",
@@ -19,8 +19,8 @@
   "gap_when_not": -2.374761904761905,
   "difference": -3.9161904761904767,
   "perm_p_value": 0.105,
-  "corr_gap_vs_spread_change": -0.3158571162945012,
-  "corr_p_value": 0.0298,
+  "corr_gap_vs_spread_change": -0.3158788995467212,
+  "corr_p_value": 0.02985,
   "share_heavy_worse": 0.7142857142857143
  },
  "french_1950_plus": {
@@ -31,8 +31,8 @@
   "gap_when_not": -1.631578947368421,
   "difference": -4.6596710526315785,
   "perm_p_value": 0.09175,
-  "corr_gap_vs_spread_change": -0.2687240913489155,
-  "corr_p_value": 0.0616,
+  "corr_gap_vs_spread_change": -0.26891473593127163,
+  "corr_p_value": 0.0615,
   "share_heavy_worse": 0.6857142857142857
  },
  "rate_shock_only": {
@@ -49,8 +49,8 @@
   "gap_when_not": -2.9053333333333327,
   "difference": -6.331095238095239,
   "perm_p_value": 0.0997,
-  "corr_gap_vs_spread_change": -0.12835285160976243,
-  "corr_p_value": 0.20225,
+  "corr_gap_vs_spread_change": -0.12835475666867519,
+  "corr_p_value": 0.2023,
   "share_heavy_worse": 0.7241379310344828,
   "median_when_tightened": -4.45,
   "median_when_not": -1.93,
