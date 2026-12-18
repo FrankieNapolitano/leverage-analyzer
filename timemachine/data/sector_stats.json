@@ -4,11 +4,11 @@
   "n": 13,
   "n_tightened": 8,
   "gap_when_tightened": -3.8575,
-  "gap_when_not": -0.4780000000000001,
-  "difference": -3.3794999999999997,
-  "perm_p_value": 0.21235,
-  "corr_gap_vs_spread_change": -0.46447471465991025,
-  "corr_p_value": 0.05995,
+  "gap_when_not": -0.45200000000000007,
+  "difference": -3.4055,
+  "perm_p_value": 0.2113,
+  "corr_gap_vs_spread_change": -0.4653809175317796,
+  "corr_p_value": 0.0597,
   "share_heavy_worse": 0.6923076923076923
  },
  "french_1928_plus": {

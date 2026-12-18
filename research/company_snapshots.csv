@@ -155,3 +155,13 @@ Date,Ticker,Name,Risk score,Tier,Bias,Net debt/EBITDA,Interest cover,FCF margin,
 2026-12-17,NVDA,NVIDIA Corporation,4.6636,Fortress,Bearish,-0.1067,497.2073,0.4192,0.0547,0.106,0.0146,-0.3534,"Avoid for now - strong company, weak trend (often a buy-the-dip watchlist name)",38.351,62.469,134.36,7.354,127.006,3260.2799
 2026-12-17,AMD,"Advanced Micro Devices, Inc.",19.7045,Fortress,Neutral,-0.6063,48.0756,0.1553,0.2266,0.7392,0.0275,-0.076,Hold / accumulate slowly,8.916,15.776,9.123,2.067,7.056,821.8228
 2026-12-17,AVGO,Broadcom Inc.,1.283,Fortress,Neutral,0.6714,13.9875,0.4422,0.0307,-0.036,0.0145,-0.0653,Hold / accumulate slowly,59.419,23.975,40.653,1.25,39.403,1829.35
+2026-12-18,ORCL,Oracle Corporation,67.4133,Fragile,Bearish,3.2621,5.2582,-0.3691,1.6118,0.5003,-0.0247,-0.3059,Avoid; bearish trades small and defined-risk only (leverage alone hasn't predicted underperformance),155.931,37.077,46.94,75.66,-28.72,378.7743
+2026-12-18,CRWV,"CoreWeave, Inc.",92.0,Fragile,Bearish,11.6036,0.0402,-2.0656,3.8374,1.8081,0.0062,-0.5135,Avoid; bearish trades small and defined-risk only (leverage alone hasn't predicted underperformance),66.219,4.184,7.1969,27.6178,-20.4208,30.4876
+2026-12-18,NBIS,Nebius Group N.V.,89.3907,Fragile,Bearish,12.1545,1.3255,-5.6723,3.4522,99.4667,0.0333,-0.6273,Avoid; bearish trades small and defined-risk only (leverage alone hasn't predicted underperformance),16.0723,7.4256,5.0654,17.4867,-12.4213,30.9592
+2026-12-18,MSFT,Microsoft Corporation,2.4238,Fortress,Bullish,-0.0325,56.0996,0.1731,0.6939,-0.0621,-0.0036,0.2274,Long - core holding candidate,57.2,64.294,195.878,135.921,59.957,3335.5496
+2026-12-18,GOOGL,Alphabet Inc.,32.4078,Healthy,Bearish,-0.6495,94.5101,0.0419,0.89,1.6265,0.0065,-0.1926,Avoid / reduce,141.917,265.098,179.551,159.804,19.747,3466.0326
+2026-12-18,AMZN,"Amazon.com, Inc.",31.8078,Healthy,Bullish,0.9015,33.7611,-0.0472,1.2376,0.1687,0.0027,0.1428,Long,271.949,114.226,158.438,196.079,-37.641,2876.7274
+2026-12-18,META,"Meta Platforms, Inc.",24.6247,Fortress,Bullish,0.2999,29.3884,0.1186,0.7847,0.7101,-0.0007,0.2689,Long - core holding candidate,114.842,82.449,133.087,104.438,28.649,1826.1148
+2026-12-18,NVDA,NVIDIA Corporation,4.6636,Fortress,Bearish,-0.1067,497.2073,0.351,0.0547,0.106,0.0143,-0.3295,"Avoid for now - strong company, weak trend (often a buy-the-dip watchlist name)",38.351,62.469,134.36,7.354,127.006,3348.4801
+2026-12-18,AMD,"Advanced Micro Devices, Inc.",19.7045,Fortress,Neutral,-0.6063,48.0756,0.1553,0.2266,0.7392,0.027,-0.0697,Hold / accumulate slowly,8.916,15.776,9.123,2.067,7.056,849.3495
+2026-12-18,AVGO,Broadcom Inc.,1.283,Fortress,Neutral,0.6714,13.9875,0.3699,0.0307,-0.036,0.0142,0.004,Hold / accumulate slowly,59.419,23.975,40.653,1.25,39.403,1880.1028
