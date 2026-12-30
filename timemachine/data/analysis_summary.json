@@ -7,20 +7,20 @@
    "nearest_type": "Expensive market meets a shock",
    "distances": {
     "Credit stress in a slowing economy": 1.235,
-    "Expensive market meets a shock": 0.683,
-    "Aftershock in a young recovery": 1.232,
-    "Fed-tightening / inflation squeeze": 0.963
+    "Expensive market meets a shock": 0.69,
+    "Aftershock in a young recovery": 1.238,
+    "Fed-tightening / inflation squeeze": 0.967
    },
    "today_percentiles": {
     "cape_vs_20y": 0.78,
-    "sp500_ret_12m": 0.46,
+    "sp500_ret_12m": 0.44,
     "short_rate_chg_12m": 0.59,
     "t10y_chg_12m": 0.87,
     "real_short_rate": 0.43,
     "curve_10y_3m": 0.3,
     "spread_vs_10y": 0.23,
     "baa_aaa_chg_12m": 0.37,
-    "vol_vs_10y": 0.89,
+    "vol_vs_10y": 0.9,
     "cpi_chg_12m": 0.67,
     "indpro_yoy": 0.51
    }
@@ -126,7 +126,7 @@
    "crash_type": "Expensive market meets a shock",
    "similarity": 71.0,
    "most_similar_on": "Unemployment change, Oil price change, Real short rate",
-   "most_different_on": "Volatility, Fed tightening (12m), Prior 12m return"
+   "most_different_on": "Volatility, Prior 12m return, Fed tightening (12m)"
   },
   {
    "id": 30,
@@ -142,7 +142,7 @@
    "peak_date": "2025-02-19",
    "depth_pct": -18.9,
    "crash_type": "Expensive market meets a shock",
-   "similarity": 58.0,
+   "similarity": 57.0,
    "most_similar_on": "Inflation, Real short rate, Industrial production",
    "most_different_on": "Oil price change, Volatility, Prior 12m return"
   },
@@ -169,7 +169,7 @@
    "peak_date": "2022-01-03",
    "depth_pct": -25.4,
    "crash_type": "Expensive market meets a shock",
-   "similarity": 52.0,
+   "similarity": 51.0,
    "most_similar_on": "Unemployment, Oil price change, Inflation",
    "most_different_on": "Unemployment change, 10-yr yield, Prior 12m return"
   },
@@ -206,9 +206,9 @@
    "next_12m_max_drawdown": -12.94
   },
   {
-   "month": "2018-05",
-   "distance": 0.44,
-   "next_12m_return": 1.73,
+   "month": "2018-04",
+   "distance": 0.45,
+   "next_12m_return": 11.25,
    "next_12m_max_drawdown": -19.78
   },
   {
@@ -216,6 +216,12 @@
    "distance": 0.49,
    "next_12m_return": -25.86,
    "next_12m_max_drawdown": -32.56
+  },
+  {
+   "month": "2018-10",
+   "distance": 0.5,
+   "next_12m_return": 12.02,
+   "next_12m_max_drawdown": -16.45
   },
   {
    "month": "2007-10",
@@ -248,12 +254,6 @@
    "next_12m_max_drawdown": -10.8
   },
   {
-   "month": "2018-11",
-   "distance": 0.62,
-   "next_12m_return": 13.8,
-   "next_12m_max_drawdown": -15.74
-  },
-  {
    "month": "2024-04",
    "distance": 0.63,
    "next_12m_return": 10.59,
@@ -266,27 +266,27 @@
    "next_12m_max_drawdown": -5.86
   },
   {
-   "month": "2025-09",
-   "distance": 0.65,
-   "next_12m_return": 14.4,
-   "next_12m_max_drawdown": -9.1
-  },
-  {
    "month": "2005-03",
    "distance": 0.65,
    "next_12m_return": 9.68,
    "next_12m_max_drawdown": -5.48
   },
   {
+   "month": "2025-09",
+   "distance": 0.65,
+   "next_12m_return": 14.4,
+   "next_12m_max_drawdown": -9.1
+  },
+  {
    "month": "1996-07",
-   "distance": 0.68,
+   "distance": 0.69,
    "next_12m_return": 49.12,
    "next_12m_max_drawdown": -9.63
   }
  ],
  "analog_months_stats": {
   "n": 15,
-  "median_next_12m_return": 9.679905809806954,
+  "median_next_12m_return": 10.591799943836877,
   "share_with_10pct_drawdown": 0.7333333333333333,
   "share_with_20pct_drawdown": 0.26666666666666666
  },
